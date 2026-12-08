@@ -1,0 +1,66 @@
+{
+  "id": "./",
+  "name": "Lifestyle and Mental Health",
+  "short_name": "Mind & Lifestyle",
+  "description": "Simple daily habits for a calmer, stronger mind: a self-help guide for patients, carers and the general public. Not a medical device.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#123642",
+  "theme_color": "#123642",
+  "lang": "en-GB",
+  "categories": [
+    "health",
+    "medical",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screen-home.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Home screen"
+    },
+    {
+      "src": "screen-chapter.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Reading a chapter"
+    },
+    {
+      "src": "screen-crisis.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Crisis help"
+    },
+    {
+      "src": "screen-worksheet.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Worksheets"
+    }
+  ]
+}

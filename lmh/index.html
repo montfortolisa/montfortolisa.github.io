@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lifestyle and Mental Health</title>
+<meta name="description" content="A self-help guide to lifestyle and mental health for patients, carers and the general public. Not a medical device.">
+<meta name="theme-color" content="#123642">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root { --teal:#1d4e5f; --deep:#123642; --gold:#c9852c; --cream:#f6f1e7; --ink:#1d1d1d; --fs:17px; }
+* { box-sizing:border-box; }
+body { margin:0; font-family: Georgia, "Times New Roman", serif; font-size:var(--fs); line-height:1.6; color:var(--ink); background:#fbfaf7; }
+header { position:sticky; top:0; z-index:5; display:flex; align-items:center; gap:8px; padding:10px 12px; background:var(--deep); color:#fff; font-family:system-ui, sans-serif; }
+header h1 { color:#fff; font-size:15px; margin:0; flex:1; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+header button, .btn { background:transparent; border:1px solid rgba(255,255,255,.35); color:#fff; border-radius:8px; padding:6px 10px; font-size:14px; }
+header .sos { text-decoration:none;  background:#9b2c2c; border-color:#9b2c2c; font-weight:700; }
+section.page, section.page [id] { scroll-margin-top:64px; }
+main { max-width:720px; margin:0 auto; padding:16px 18px 80px; }
+nav#toc { position:fixed; inset:0 25% 0 0; max-width:340px; background:#fff; z-index:10; overflow:auto; box-shadow:2px 0 18px rgba(0,0,0,.25); transform:translateX(-105%); transition:transform .2s; font-family:system-ui,sans-serif; }
+nav#toc.open { transform:none; }
+nav#toc ol { list-style:none; margin:0; padding:8px 0; }
+nav#toc a { display:block; padding:10px 16px; color:var(--teal); text-decoration:none; border-bottom:1px solid #eee; font-size:15px; }
+#shade { position:fixed; inset:0; background:rgba(0,0,0,.35); z-index:9; display:none; }
+#shade.on { display:block; }
+h1,h2,h3 { font-family: system-ui, sans-serif; color:var(--teal); line-height:1.25; }
+.page h1 { font-size:1.6em; margin-top:.4em; }
+img { max-width:100%; height:auto; }
+img.emblem { width:72px; height:72px; display:block; margin:6px 0 -4px; }
+figure { margin:1em 0; } figcaption { font-size:.8em; color:#555; font-family:system-ui,sans-serif; }
+.feature, .box, .crisis { padding:12px 14px; margin:1em 0; border-radius:10px; border-left:4px solid var(--teal); background:#eef4f5; }
+.story { background:var(--cream); border-left-color:#8a6d3b; font-style:italic; }
+.tryit { background:#eaf3e3; border-left-color:#5b7f3a; }
+.myth { background:#fbf0e3; border-left-color:var(--gold); }
+.keypoints { background:var(--teal); color:#fff; } .keypoints strong { color:#fff; }
+.reflect { background:#fff; border:1px dashed #8a6d3b; }
+.dyk { background:#fff7e6; border:1px solid #e8c37a; }
+.pullquote { text-align:center; font-size:1.2em; font-style:italic; color:var(--teal); }
+table { border-collapse:collapse; width:100%; font-size:.85em; display:block; overflow-x:auto; }
+th,td { border:1px solid #ccc; padding:6px; vertical-align:top; }
+td:first-child, th:first-child { position:sticky; left:0; background:#f4f8f9; min-width:110px; z-index:1; }
+td textarea { min-width:64px; }
+textarea { width:100%; min-width:70px; font:inherit; font-size:.9em; border:1px solid #bbb; border-radius:6px; padding:4px; background:#fff; }
+a.tel { color:#9b2c2c; font-weight:700; white-space:nowrap; }
+.signoff { display:block; text-align:right; font-style:italic; }
+#home { text-align:center; }
+#home img.cover { width:min(70vw,300px); border-radius:6px; box-shadow:0 8px 24px rgba(0,0,0,.25); margin:12px auto 18px; display:block; }
+.tiles { display:grid; grid-template-columns:1fr 1fr; gap:10px; text-align:left; }
+.tile { display:block; padding:14px; border-radius:12px; background:#fff; border:1px solid #e3e3e3; color:var(--teal); text-decoration:none; font-family:system-ui,sans-serif; font-weight:600; }
+.tile.red { background:#9b2c2c; color:#fff; border-color:#9b2c2c; }
+.tile small { display:block; font-weight:400; color:#666; margin-top:4px; } .tile.red small { color:#fde; }
+.disclaimer { font-size:.8em; color:#555; margin-top:18px; font-family:system-ui,sans-serif; }
+#search { width:100%; padding:10px 12px; font-size:16px; border-radius:10px; border:1px solid #bbb; margin:8px 0; }
+#results a { display:block; padding:10px 0; border-bottom:1px solid #eee; color:var(--teal); text-decoration:none; font-family:system-ui,sans-serif; }
+#results small { display:block; color:#555; }
+.pager { display:flex; justify-content:space-between; gap:10px; margin-top:28px; font-family:system-ui,sans-serif; }
+.pager a { flex:1; padding:12px; border-radius:10px; background:var(--teal); color:#fff; text-decoration:none; text-align:center; font-size:14px; }
+.tools { display:flex; gap:8px; justify-content:center; margin:14px 0; font-family:system-ui,sans-serif; }
+.tools button { border:1px solid #bbb; background:#fff; border-radius:8px; padding:6px 12px; font-size:14px; }
+</style></head>
+<body>
+<header>
+  <button id="menu" aria-label="Contents">☰</button>
+  <h1 id="htitle">Lifestyle and Mental Health</h1>
+  <a class="btn sos" href="#s1">Crisis help</a>
+</header>
+<div id="shade"></div>
+<nav id="toc" aria-label="Contents"><ol>
+  <li><a href="#home">Home</a></li><li><a href="#find">Search the book</a></li><li><a href="#s1">If You Are in Crisis</a></li><li><a href="#s2">Foreword</a></li><li><a href="#s3">Preface</a></li><li><a href="#s5">Contributors</a></li><li><a href="#s6">How to Use This Book</a></li><li><a href="#s7">1. Introduction</a></li><li><a href="#s8">2. Understanding Mental Health</a></li><li><a href="#s9">3. Managing Stress</a></li><li><a href="#s22">Worksheets</a></li><li><a href="#s23">Where to Find Help</a></li><li><a href="#s24">Glossary</a></li><li><a href="#s27">About the Editor</a></li><li><a href="#fullbook">Get the full book</a></li>
+  <li><a href="privacy.html">Privacy policy</a></li></ol></nav>
+<main>
+<section id="home" class="page">
+  <img class="cover" src="cover.png" alt="Book cover: Lifestyle and Mental Health">
+  <div class="tiles">
+    <a class="tile" href="#s7">Read free chapters<small>Chapters 1–3</small></a>
+    <a class="tile" href="#find">Search<small>Find any topic</small></a>
+    <a class="tile" href="#s22">My worksheets<small>Saved on this phone only</small></a>
+    <a class="tile red" href="#s1">Crisis help<small>Tap to call a helpline</small></a>
+  </div>
+  <div class="tools"><button data-fs="-1">A−</button><button data-fs="1">A+</button></div>
+  <p class="disclaimer">This app provides general information about lifestyle and mental health. It is not a medical device and does not diagnose or treat any condition. It is not a substitute for advice from a qualified health professional. In an emergency, call 112 or go to the nearest hospital.</p>
+</section>
+<section id="find" class="page" hidden><h1>Search the book</h1><input id="search" type="search" placeholder="e.g. sleep, tramadol, worry" autocomplete="off"><div id="results"></div></section>
+<section id="s1" class="page" hidden><h1 class="front unnumbered crisis-heading" id="if-you-are-in-crisis">If
+You Are in Crisis</h1>
+<div class="crisis">
+<p><strong>If you or someone you know is in immediate danger, or is
+thinking about ending their life, get help now.</strong></p>
+<ul>
+<li><strong>Call <a class="tel" href="tel:112">112</a></strong>, Nigeria’s toll-free national emergency
+number. If it does not connect, call <strong><a class="tel" href="tel:122">122</a></strong> (ambulance),
+<strong><a class="tel" href="tel:999">999</a></strong> (police) or <strong><a class="tel" href="tel:998">998</a></strong> (fire).</li>
+<li><strong>Go to the nearest hospital emergency department</strong>, or
+to a psychiatric hospital or the psychiatry department of a teaching
+hospital or federal medical centre.</li>
+<li><strong>Do not leave a person who is at risk alone.</strong> Remove
+anything they could use to harm themselves, and stay with them until
+help arrives.</li>
+</ul>
+<p><strong>Free, confidential helplines</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Service</th>
+<th>Contact</th>
+<th>Hours</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>SURPIN (Suicide Research and Prevention Initiative)</td>
+<td><a class="tel" href="tel:08000787746">0800 078 7746</a> (toll-free); <a class="tel" href="tel:09080217555">0908 021 7555</a>; <a class="tel" href="tel:09034400009">0903 440 0009</a>;
+<a class="tel" href="tel:08142241007">0814 224 1007</a> (Hausa)</td>
+<td>Toll-free line: 24 hours</td>
+</tr>
+<tr class="even">
+<td>Lagos Lifeline (Lagos State; open to callers from anywhere in
+Nigeria)</td>
+<td><a class="tel" href="tel:070000006463">0700 0000 6463</a> (toll-free); <a class="tel" href="tel:02014106463">020 1410 6463</a>; WhatsApp
+<a class="tel" href="tel:09090006463">0909 000 6463</a></td>
+<td>24 hours</td>
+</tr>
+<tr class="odd">
+<td>She Writes Woman</td>
+<td><a class="tel" href="tel:08008002000">0800 800 2000</a> (toll-free)</td>
+<td>24 hours</td>
+</tr>
+<tr class="even">
+<td>Mentally Aware Nigeria Initiative (MANI)</td>
+<td><a class="tel" href="tel:08091116264">0809 111 6264</a>; <a class="tel" href="tel:08111680686">0811 168 0686</a>; WhatsApp <a class="tel" href="tel:09168417413">0916 841 7413</a></td>
+<td>Not stated</td>
+</tr>
+<tr class="odd">
+<td>Cece Yara Child Helpline (for children at risk)</td>
+<td><a class="tel" href="tel:08008008001">0800 800 8001</a> (free for children)</td>
+<td>24 hours</td>
+</tr>
+</tbody>
+</table>
+<p><span class="small">Helpline numbers can change. These were checked
+in November 2026; please confirm a number before relying on
+it.</span></p>
+</div>
+</section><section id="s2" class="page" hidden><h1 class="front unnumbered" id="foreword">Foreword</h1>
+<p>Good health is the foundation on which every family, community and
+economy is built. Yet for too long, mental health has been the neglected
+half of that foundation. In our homes, markets, schools and places of
+worship, many people silently carry depression, anxiety, the burden of
+drug misuse, or the strain of caring for a loved one who is unwell. Too
+often they suffer alone, held back by stigma, by misinformation, or
+simply by not knowing where to turn.</p>
+<p>It is therefore a great pleasure to commend <em>Lifestyle and Mental
+Health: Simple Daily Habits for a Calmer, Stronger Mind</em> to every
+reader in Anambra State, across Nigeria and beyond.</p>
+<p>This book does something that is both simple and profound. It reminds
+us that mental health is not only treated in hospitals; it is built, day
+by day, through the way we eat, sleep, move, rest, relate to one another
+and cope with stress. In clear, warm and practical language, and with
+examples drawn from our own foods, families and communities, it shows
+ordinary people what they can begin to do today to protect their minds
+and those of the people they love.</p>
+<p>I am particularly pleased that the book speaks honestly about the
+misuse of alcohol, tramadol, codeine, cannabis and “mkpuru mmiri”, which
+has caused so much pain to our young people and their families. It
+addresses the needs of young people, expectant and new mothers and older
+adults, and gives carers the guidance and encouragement they so often
+lack. Just as importantly, it explains when and where to seek
+professional help, and it challenges the harmful beliefs and practices
+that keep people with mental illness from receiving humane and effective
+care.</p>
+<p>In Anambra State, health remains a priority of the administration of
+His Excellency, Prof. Chukwuma Charles Soludo. We are working to
+strengthen our health system from the primary health care level upwards,
+so that every resident can access quality, affordable care. Through the
+Healthy Living with Nonye Soludo initiative, championed by Her
+Excellency, Dr Nonye Soludo, we have also placed prevention, healthy
+lifestyles and mental well-being at the centre of public health
+education, and we continue to speak out against the stigma that
+surrounds mental illness. This book complements those efforts. It places
+reliable, expert knowledge directly in the hands of the people, which is
+where prevention begins.</p>
+<p>I congratulate the editor, Dr Montfort Uche Olisa, the reviewers and
+the team of distinguished psychiatrists who contributed to this work.
+They have given their knowledge freely, so that families who may never
+see a psychiatrist can still benefit from their expertise.</p>
+<p>I encourage health workers, teachers, faith and community leaders,
+parents, young people, and everyone who cares about the well-being of
+others to read this book, to share it and, above all, to put its lessons
+into practice. A healthier, happier and more productive society begins
+with each of us taking care of our own mind, and supporting one another
+to do the same.</p>
+<p><span class="signoff">Dr Afam Ben Obidike</span><br/>
+<span class="signoff">Honourable Commissioner for Health, Anambra
+State</span><br/>
+<span class="signoff">Awka, 3 December 2026</span></p>
+</section><section id="s3" class="page" hidden><h1 class="front unnumbered" id="preface">Preface</h1>
+<p>In today’s fast-paced and demanding world, many people struggle to
+keep a healthy lifestyle and to give their mental well-being the
+attention it deserves. Mental health concerns affect everyone: patients
+receiving treatment, the families and carers who support them, and
+members of the general public who simply want to live well.</p>
+<p>This book was conceived to meet a clear need for a practical,
+accessible self-help guide on lifestyle and mental health. It explains
+in plain language how everyday choices about stress, food, physical
+activity, sleep, relationships and self-care affect the way we think,
+feel and act. It also explains when and how to seek professional help,
+and how to stay well in the long term.</p>
+<p>The chapters were written jointly by a team of consultant
+psychiatrists and senior registrars in psychiatry. A person with lived
+experience of mental illness has generously shared his story, because
+recovery is best understood through the voices of those who have walked
+the road.</p>
+<p>Whether you are undergoing treatment, caring for someone who is, or
+simply aiming to improve your general well-being, we hope this book will
+serve as a trusted companion. Use it alongside, and never instead of,
+the advice of your health professionals.</p>
+<p><span class="signoff">Dr Montfort Uche Olisa</span><br/>
+<span class="signoff">Editor</span></p>
+</section><section id="s5" class="page" hidden><h1 class="front unnumbered" id="contributors">Contributors</h1>
+<div class="contributors">
+<h2 id="editor">Editor</h2>
+<p><strong>Dr Montfort Uche Olisa</strong>, MBBS, FMCPsych<br/>
+Consultant Neuropsychiatrist, Federal Neuropsychiatric Hospital, Enugu;
+Adjunct Senior Lecturer, College of Medicine, Enugu State University of
+Science and Technology (ESUT)</p>
+<h2 id="graphics-editor">Graphics Editor</h2>
+<p><strong>Dr Olisa Ruth Chinonso</strong>, PhD</p>
+<h2 id="reviewers">Reviewers</h2>
+<p><strong>Assoc. Prof. Mark Ezeme</strong>, MBBS, FMCPsych<br/>
+Associate Professor of Psychiatry, College of Medicine, Enugu State
+University of Science and Technology (ESUT); Honorary Consultant, ESUT
+Teaching Hospital, Enugu</p>
+<p><strong>Prof. Kennedy Amadi</strong>, MBBS, FWACP (Psych)<br/>
+Professor of Psychiatry, College of Medicine, University of Nigeria
+(UNN); Honorary Consultant, University of Nigeria Teaching Hospital
+(UNTH), Enugu</p>
+<h2 id="contributors-1">Contributors</h2>
+<p><strong>Dr Ijeoma Charles-Ugwuagbo</strong>, MBBS, FMCPsych, FWACP
+(Psych)<br/>
+Consultant Psychiatrist, David Umahi Federal University Teaching
+Hospital, Uburu; Lecturer and Researcher, David Umahi Federal University
+of Health Sciences, Uburu</p>
+<p><strong>Dr Christian Ezea</strong>, MBBS<br/>
+Senior Registrar in Psychiatry, Federal Neuropsychiatric Hospital,
+Enugu</p>
+<p><strong>Assoc. Prof. Theclar Ogochukwu Iyidobi</strong>, MBBS, FWACP
+(Psych)<br/>
+Associate Professor of Psychiatry, State University of Medical and
+Applied Sciences (SUMAS), Igbo-Eno, Enugu State; Consultant
+Psychiatrist, University of Nigeria Teaching Hospital (UNTH), Enugu</p>
+<p><strong>Dr Angela Ijeoma Nwangwu</strong>, MBBS, FMCPsych<br/>
+Consultant Psychiatrist, Federal Neuropsychiatric Hospital, Enugu</p>
+<p><strong>Assoc. Prof. Nichodemus Okwudili Kingsley Obayi</strong>,
+MBBS, FMCPsych<br/>
+Associate Professor of Psychiatry, Ebonyi State University, Abakaliki;
+Chief Consultant Psychiatrist, Alex Ekwueme Federal University Teaching
+Hospital, Abakaliki</p>
+<p><strong>Dr Montfort Uche Olisa</strong>, MBBS, FMCPsych<br/>
+Consultant Neuropsychiatrist, Federal Neuropsychiatric Hospital, Enugu;
+Adjunct Senior Lecturer, College of Medicine, Enugu State University of
+Science and Technology (ESUT)</p>
+<p><strong>Dr Nnamdi Onuoha</strong>, MBBS<br/>
+Senior Registrar in Psychiatry, Federal Neuropsychiatric Hospital,
+Enugu</p>
+<p><strong>Dr Nancy Kenechi Orjinta</strong>, MBBS, FWACP (Psych)<br/>
+Consultant Psychiatrist, College of Medicine, Veritas University,
+Abuja</p>
+<p><em>All contributors wrote and reviewed the chapters of this book
+jointly.</em></p>
+</div>
+</section><section id="s6" class="page" hidden><h1 class="front unnumbered" id="how-to-use-this-book">How to Use This
+Book</h1>
+<p>You do not need to read this book from cover to cover. Each chapter
+stands on its own, so you can go straight to the topic that matters most
+to you today.</p>
+<ul>
+<li><strong>If you are new to mental health topics</strong>, begin with
+Chapters 1 and 2, which explain what mental health is, what common
+conditions look like and how lifestyle affects them.</li>
+<li><strong>If you want practical changes you can start this
+week</strong>, turn to the chapters on stress (Chapter 3), nutrition
+(Chapter 4), exercise (Chapter 5), sleep (Chapter 6), social connections
+(Chapter 7) and self-care (Chapter 8).</li>
+<li><strong>If alcohol or drugs are a concern</strong> for you or your
+family, read Chapter 9.</li>
+<li><strong>For young people, new and expectant mothers, and older
+adults</strong>, read Chapter 10.</li>
+<li><strong>If you are worried that you or someone close to you needs
+help</strong>, read Chapter 11 on seeking professional help, and Chapter
+13 if you are a carer.</li>
+<li><strong>To stay well over the years</strong>, read Chapter 12.</li>
+<li><strong>For encouragement</strong>, read Chapter 14, a personal
+account of recovery.</li>
+</ul>
+<h2 id="features-of-this-book">Features of this book</h2>
+<p>Most chapters include the following:</p>
+<div class="feature story">
+<p><strong>Case story</strong></p>
+<p><strong>Case stories</strong> open many chapters. They are composites
+based on common experiences; names and details are fictional.</p>
+</div>
+<div class="feature learn">
+<p><strong>In this chapter you will learn</strong> sets out what the
+chapter covers.</p>
+</div>
+<div class="feature tryit">
+<p><strong>Try this</strong> boxes give a practical exercise to start
+straight away.</p>
+</div>
+<div class="feature myth">
+<p><strong>Myth or fact?</strong> boxes correct common
+misunderstandings.</p>
+</div>
+<div class="feature keypoints">
+<p><strong>Key points</strong> summarise the chapter.</p>
+</div>
+<div class="feature reflect">
+<p><strong>Questions for reflection</strong> help you apply the chapter
+to your own life.</p>
+</div>
+<p>At the back of the book you will find <strong>worksheets</strong> to
+photocopy or copy into a notebook, a list of <strong>where to find
+help</strong>, and a <strong>glossary</strong> of terms.</p>
+<p>Make one or two changes at a time, and be patient with yourself.
+Small, steady steps are more likely to last than dramatic changes. If
+anything you read raises concerns about your health, speak to a doctor
+or another qualified health professional.</p>
+</section><section id="s7" class="page" hidden><img alt="" class="emblem" src="ch1.svg"/><h1 id="chapter-1-introduction">Chapter 1: Introduction</h1>
+<div class="feature story">
+<p><strong>Case story</strong></p>
+<p>Ngozi is 34, a teacher and a mother of two. For months she has been
+sleeping badly, skipping breakfast, living on tea and bread, and lying
+awake worrying about school fees. She has stopped going to her church
+choir because she “has no strength”. She does not think of herself as
+someone with a mental health problem; she simply feels tired, irritable
+and flat. One evening her sister asks, gently, “Ngozi, when last did you
+laugh?” She cannot remember.</p>
+</div>
+<h2 id="why-lifestyle-and-mental-well-being-matter">Why Lifestyle and
+Mental Well-Being Matter</h2>
+<p>Ngozi’s story is a familiar one. The pressures of modern life (work,
+family responsibilities, money worries and social obligations) often
+push our physical and mental health to the bottom of the list. Yet the
+foundation of a fulfilling and productive life is built on good health
+and a sound mind.</p>
+<p>Research has consistently shown that a healthy lifestyle, which
+includes a balanced diet, regular physical activity, adequate sleep and
+effective stress management, helps prevent chronic diseases and improves
+overall quality of life. Mental well-being is just as important. It
+shapes how we think, feel and act, and it allows us to cope with the
+inevitable stresses of life, work productively and contribute to our
+families and communities.</p>
+<p>The two are closely connected. When Ngozi sleeps poorly, she has less
+patience; when she has less patience, she withdraws from friends; when
+she withdraws, she has fewer people to share her worries with, and she
+sleeps even worse. The good news is that the cycle also works in
+reverse. Small, deliberate changes in how we eat, move, sleep, rest and
+connect with others can lift mood, sharpen thinking and protect against
+mental illness. This book shows you how.</p>
+<div class="pullquote">
+<p>“Good health and a sound mind are the foundation of a fulfilling
+life.”</p>
+</div>
+<h2 id="who-this-book-is-for">Who This Book Is For</h2>
+<p>This book is written for three groups of readers. If you are
+<strong>living with a mental health condition</strong>, it offers
+practical ways to support your treatment and recovery. If you are
+<strong>caring for someone</strong> who is unwell, it will help you
+understand what they are going through, support them well and look after
+yourself. And if you simply want to <strong>feel better and stay
+well</strong>, it offers simple, tested steps you can start today.</p>
+<p>Each chapter combines expert knowledge with real-life examples and
+actionable steps. You will meet people, like Ngozi, whose experiences
+may remind you of your own. You will find exercises to try, common myths
+corrected, and questions to help you reflect on your own life.
+Throughout, we encourage you to use this book alongside, and never
+instead of, the advice of your health professionals.</p>
+<p>Our hope is that this book will help to build a culture in which
+mental health is spoken about openly, cared for early and valued as
+highly as physical health.</p>
+<div class="feature dyk">
+<p><strong>Did you know?</strong></p>
+<p>In Nigeria’s national survey, about one adult in eight had
+experienced a mental disorder at some point in their life (Gureje et
+al., 2006).</p>
+</div>
+<div class="feature keypoints">
+<p><strong>Key points</strong></p>
+<ul>
+<li>Physical health, lifestyle and mental well-being are closely linked;
+each affects the others.</li>
+<li>Small, steady changes in daily habits can make a real difference to
+how you feel.</li>
+<li>This book is for patients, carers and anyone who wants to stay
+well.</li>
+</ul>
+</div>
+</section><section id="s8" class="page" hidden><img alt="" class="emblem" src="ch2.svg"/><h1 id="chapter-2-understanding-mental-health">Chapter 2: Understanding
+Mental Health</h1>
+<div class="feature learn">
+<p><strong>In this chapter you will learn</strong></p>
+<ul>
+<li>what mental health is, and how common mental health conditions
+are;</li>
+<li>the signs of the most common conditions;</li>
+<li>how lifestyle affects mental well-being; and</li>
+<li>how stigma keeps people from getting help, and what we can do about
+it.</li>
+</ul>
+</div>
+<h2 id="what-is-mental-health">What Is Mental Health?</h2>
+<p>Mental health is more than the absence of mental illness. It is a
+state of well-being in which you can cope with the normal stresses of
+life, work productively, enjoy relationships and make a contribution to
+your community. Like physical health, it can change over time, and
+everyone has mental health, just as everyone has physical health.</p>
+<p>Mental health conditions are common. In the Nigerian Survey of Mental
+Health and Well-Being, about one in eight adults had experienced a
+mental disorder at some point in their lives (Gureje et al., 2006). Many
+more people experience periods of stress, low mood or anxiety that,
+while not amounting to an illness, still affect their quality of life.
+Mental health conditions are not a sign of weakness, laziness or a lack
+of faith. They arise from a mix of biological, psychological and social
+factors, and most of them can be treated effectively.</p>
+<div class="pullquote">
+<p>“Mental health conditions are common, treatable and nobody’s
+fault.”</p>
+</div>
+<h2 id="common-mental-health-conditions">Common Mental Health
+Conditions</h2>
+<p>The descriptions below are based on the two main international
+classification systems (American Psychiatric Association, 2013; World
+Health Organization, 2018) and on standard textbooks of psychiatry
+(Harrison et al., 2018; Sadock et al., 2015). They are a guide to
+recognising when something may be wrong, not a tool for diagnosing
+yourself or others; only a qualified professional can make a
+diagnosis.</p>
+<p><strong>Depression</strong> is more than ordinary sadness. It is a
+persistent low mood, or a loss of interest and pleasure in activities
+once enjoyed, lasting at least two weeks. It often comes with changes in
+appetite and weight, poor sleep or sleeping too much, tiredness and loss
+of energy, difficulty concentrating and making decisions, and feelings
+of worthlessness or excessive guilt. Some people have thoughts of death
+or suicide. <em>If you are having such thoughts, please turn now to</em>
+If You Are in Crisis <em>at the front of this book.</em></p>
+<p><strong>Anxiety disorders</strong> involve excessive worry or fear
+about everyday situations, out of proportion to the actual risk. People
+may feel restless and on edge, notice a pounding heart, rapid breathing,
+sweating or trembling, and find it hard to concentrate or sleep. Many
+begin to avoid the situations that make them anxious, which, over time,
+makes the anxiety worse.</p>
+<p><strong>Bipolar disorder</strong> causes extreme swings of mood.
+During <em>manic</em> (or milder <em>hypomanic</em>) episodes, a person
+may have increased energy, euphoria or irritability, a greatly reduced
+need for sleep, unusually rapid speech and risky behaviour, such as
+reckless spending. During depressive episodes, the symptoms are like
+those of depression.</p>
+<p><strong>Schizophrenia</strong> affects how a person thinks, perceives
+and behaves. Its main features are <em>delusions</em> (firmly held false
+beliefs not based in reality), <em>hallucinations</em> (seeing or
+hearing things that are not present), disorganised thinking and speech,
+and abnormal behaviour. Many people also have “negative” symptoms, such
+as reduced emotion, motivation and ability to function.</p>
+<p><strong>Obsessive–compulsive disorder (OCD)</strong> involves
+persistent, unwanted thoughts (obsessions) that cause anxiety, and
+repetitive behaviours or mental acts (compulsions), such as repeated
+washing or checking, carried out to reduce that anxiety. These can take
+up hours each day and interfere significantly with daily life.</p>
+<p><strong>Post-traumatic stress disorder (PTSD)</strong> can follow a
+frightening or life-threatening event, such as an assault, accident,
+kidnapping or violent conflict. It brings intrusive memories, flashbacks
+and nightmares, severe anxiety and constant alertness for danger,
+avoidance of reminders of the trauma, and negative changes in thinking
+and mood.</p>
+<p><strong>Substance use disorders</strong> occur when a person cannot
+control their use of alcohol or drugs, such as cannabis, tramadol,
+codeine-containing cough syrups or methamphetamine (“mkpuru mmiri”),
+despite clear harm. Signs include strong cravings, needing more to get
+the same effect (tolerance), unpleasant symptoms when stopping
+(withdrawal), neglecting responsibilities and continuing to use despite
+health, family, financial or legal problems. In Nigeria’s national drug
+use survey, about one in seven adults aged 15–64 had used a drug other
+than alcohol or tobacco in the past year (United Nations Office on Drugs
+and Crime [UNODC], 2018). Substance use can trigger or worsen
+depression, anxiety and psychosis. Effective treatment is available (see
+Chapter 9). Stopping some substances, especially alcohol, suddenly after
+heavy use can be dangerous without medical supervision.</p>
+<div class="feature myth">
+<p><strong>Myth or fact?</strong></p>
+<p><strong>Myth:</strong> Mental illness is caused by a spiritual
+attack, a curse or a weak character.<br/>
+<strong>Fact:</strong> Mental illnesses are health conditions with
+biological, psychological and social causes. Faith and spiritual support
+can be a great source of strength, but they work best alongside, not
+instead of, medical treatment.</p>
+<p><strong>Myth:</strong> People with mental illness cannot
+recover.<br/>
+<strong>Fact:</strong> With the right treatment and support, most people
+with mental health conditions improve significantly, and many recover
+fully.</p>
+</div>
+<div class="feature dyk">
+<p><strong>Did you know?</strong></p>
+<p>Half of all lifetime mental health conditions begin by the age of 14
+(Kessler et al., 2005).</p>
+</div>
+<h2 id="how-lifestyle-affects-mental-well-being">How Lifestyle Affects
+Mental Well-Being</h2>
+<p>Your daily habits have a powerful effect on your mental health. Six
+areas matter most, and each has its own chapter in this book.</p>
+<p><em>Nutrition</em> (Chapter 4): the brain needs a steady supply of
+nutrients. A balanced diet rich in fruits, vegetables, whole grains,
+lean proteins and healthy fats supports brain health, while deficiencies
+in omega-3 fatty acids, vitamins and minerals can affect mood and
+thinking. <em>Physical activity</em> (Chapter 5) releases chemicals that
+lift mood, reduces stress and improves sleep, and it can ease the
+symptoms of depression and anxiety. <em>Sleep</em> (Chapter 6) restores
+the brain; poor sleep worsens anxiety and depression, and a regular
+routine improves it. <em>Stress management</em> (Chapter 3) matters
+because chronic stress is a major trigger of anxiety and depression.
+<em>Social connections</em> (Chapter 7) provide emotional support,
+reduce loneliness and give a sense of belonging. Finally, <em>substance
+use</em> (Chapter 9) harms mental health: alcohol, tobacco, cannabis and
+other drugs can cause or worsen mental illness, and help for addiction
+is important.</p>
+<h2 id="overcoming-stigma">Overcoming Stigma</h2>
+<p>Stigma, the negative attitudes and discrimination directed at people
+with mental illness, remains one of the biggest barriers to care in
+Nigeria. People with mental health conditions are often called names,
+hidden away, denied jobs or abandoned by family. Fear of this treatment
+leads many to delay seeking help until their condition is severe.</p>
+<p>Each of us can help to change this. <strong>Education and
+awareness</strong> correct misconceptions; sharing accurate information
+makes it normal to talk about mental health. <strong>Personal stories
+and testimonies</strong>, like the one in Chapter 14, build empathy and
+show that recovery is possible. <strong>Language matters</strong>: words
+such as “crazy”, “mad” or “insane” wound people and reinforce
+stereotypes, so choose respectful, person-first language, such as “a
+person living with schizophrenia”. <strong>Open conversation</strong> in
+families, workplaces, schools and places of worship helps people feel
+less alone. And <strong>advocacy</strong> for accessible, affordable
+services, including the implementation of Nigeria’s National Mental
+Health Act, 2021, and support for mental health campaigns and
+organisations, helps ensure that more people receive the care they
+need.</p>
+<div class="feature keypoints">
+<p><strong>Key points</strong></p>
+<ul>
+<li>Mental health conditions are common, treatable and nobody’s
+fault.</li>
+<li>Knowing the warning signs helps you seek help early, for yourself or
+others.</li>
+<li>Diet, activity, sleep, stress, relationships and substance use all
+affect mental health.</li>
+<li>Stigma keeps people from care; respectful language and open
+conversation help to end it.</li>
+</ul>
+</div>
+<div class="feature reflect">
+<p><strong>Questions for reflection</strong></p>
+<ol type="1">
+<li>What did you grow up believing about the causes of mental illness?
+Has this chapter changed any of those beliefs?</li>
+<li>Which of the six lifestyle areas do you think most affects your own
+mental well-being right now?</li>
+</ol>
+</div>
+</section><section id="s9" class="page" hidden><img alt="" class="emblem" src="ch3.svg"/><h1 id="chapter-3-managing-stress">Chapter 3: Managing Stress</h1>
+<div class="feature story">
+<p><strong>Case story</strong></p>
+<p>Emeka, 41, runs a small electronics shop in Onitsha. Prices keep
+rising, two customers owe him money, and his landlord has increased the
+rent. He has frequent headaches, his heart races at night, and he snaps
+at his children. He drinks two or three bottles of beer every evening
+“to relax”, but wakes up feeling worse.</p>
+</div>
+<div class="feature learn">
+<p><strong>In this chapter you will learn</strong></p>
+<ul>
+<li>what stress is, and why some stress is good for you;</li>
+<li>how to recognise the signs of stress in yourself;</li>
+<li>practical techniques to calm your body and mind; and</li>
+<li>how to find a healthier balance between work and the rest of
+life.</li>
+</ul>
+</div>
+<h2 id="what-is-stress">What Is Stress?</h2>
+<p>Stress has no single, universal definition. Selye (1956) described it
+as the “non-specific response of the body to any demand for change”.
+Palmer (1989) described it as “the psychological, physiological and
+behavioural response by an individual when they perceive a lack of
+equilibrium between the demands placed upon them and their ability to
+meet those demands, which, over time, may lead to ill-health”. In other
+words, stress arises when we feel that what life is asking of us is more
+than we can manage.</p>
+<p>Not all stress is harmful. Positive stress, or <em>eustress</em>,
+motivates and energises us, for example before a football match, an
+examination or a public speech. Negative stress, or <em>distress</em>,
+especially when it is intense or goes on for a long time, can lead to
+both physical and mental health problems. As Tubesing (1981) put it,
+“Stress is like spice – in the right proportion it enhances the flavour
+of a dish; too little produces a bland, dull meal; and too much may
+choke you.”</p>
+<p>When we face a threat, the body releases stress hormones such as
+adrenaline and cortisol, preparing us to “fight or flee” (Figure 1).
+This response is useful in a real emergency, but when it is switched on
+day after day by ongoing worries, it wears down the body and mind.</p>
+<figure id="fig-stress">
+<img alt="The stress response: helpful in short bursts, harmful when it never switches off." loading="lazy" src="fig-stress.png" style="width:100.0%"/>
+<figcaption aria-hidden="true">The stress response: helpful in short
+bursts, harmful when it never switches off.</figcaption>
+</figure>
+<div class="pullquote">
+<p>“Some stress is helpful; stress that never switches off is not.”</p>
+</div>
+<h2 id="recognising-the-signs-of-stress">Recognising the Signs of
+Stress</h2>
+<p>Stress shows itself differently in each person, often subtly at
+first, which is why it is worth learning your own early warning signs.
+<em>Psychological signs</em> include anxious thoughts, feeling
+overwhelmed or pressured, anger, irritability or restlessness, sadness,
+forgetfulness and difficulty concentrating; in severe cases, some people
+have suicidal thoughts. <em>Physical signs</em> include sleep problems,
+headaches, a rapid heartbeat and breathing, stomach aches, raised blood
+pressure, tiredness and changes in appetite. <em>Behavioural signs</em>
+include drinking, eating or smoking more, struggling to complete tasks,
+avoiding activities you used to enjoy, and aggression.</p>
+<p>Keeping a Stress Log (Worksheet 5) for a week can help you spot your
+own pattern. Emeka shows signs in all three groups: headaches and a
+racing heart, irritability, and drinking more. His beer helps for an
+hour but disturbs his sleep and leaves him less able to cope the next
+day.</p>
+<div class="box">
+<p><strong>Note:</strong> Some physical symptoms of stress, such as
+chest pain or a rapid heartbeat, can also be signs of a medical
+emergency. If you have chest pain, especially with breathlessness,
+sweating or pain spreading to the arm or jaw, seek medical help
+immediately.</p>
+</div>
+<div class="feature dyk">
+<p><strong>Did you know?</strong></p>
+<p>Slow, deep breathing calms the body’s stress response and slows the
+heart rate within minutes (Zaccaro et al., 2018).</p>
+</div>
+<h2 id="techniques-for-managing-stress">Techniques for Managing
+Stress</h2>
+<p>The good news is that stress responds well to simple, regular
+practice. You do not need to use every technique below; choose two or
+three that suit you and practise them until they become habits.</p>
+<p><strong>Calm your body first.</strong> <em>Deep breathing</em>, also
+called diaphragmatic or abdominal breathing, is the quickest way to
+switch off the stress response: it slows the heart rate and lowers blood
+pressure (Zaccaro et al., 2018). <em>Progressive muscle relaxation</em>,
+developed by Edmund Jacobson (1938), involves tensing and then relaxing
+each muscle group in turn, which releases physical tension and
+anxiety.</p>
+<div class="feature tryit">
+<p><strong>Try this: Belly breathing (5 minutes)</strong></p>
+<ol type="1">
+<li>Sit or lie down comfortably. Place one hand on your stomach and the
+other on your chest.</li>
+<li>Breathe in slowly through your nose for a count of four, letting
+your stomach rise under your hand. Your chest should hardly move.</li>
+<li>Breathe out slowly through pursed lips for a count of six, feeling
+your hand fall.</li>
+<li>Repeat for five minutes. Practise once or twice a day, and use it
+whenever you feel tension rising.</li>
+</ol>
+</div>
+<p><strong>Look after the basics.</strong> <em>Regular physical
+activity</em> reduces stress, builds emotional resilience and improves
+sleep (Childs &amp; de Wit, 2014); aim for at least 30 minutes on most
+days (see Chapter 5). <em>Healthy eating</em> gives you the energy to
+cope; avoid skipping meals, and limit fast foods, sugar and alcohol,
+which make stress worse (Chapter 4). <em>Adequate sleep</em> restores
+body and mind, while chronic sleep loss disrupts the body’s stress
+system and reduces our ability to handle stressors (Suchecki et al.,
+2012) (Chapter 6).</p>
+<p><strong>Calm your mind.</strong> <em>Guided imagery</em>, visualising
+a peaceful place or happy memory, can increase feelings of relaxation
+and reduce stress (Toussaint et al., 2021). <em>Mindfulness</em> means
+paying attention to the present moment without judgement; regular
+practice helps you respond to stressors calmly rather than react to
+them. Yoga, prayer and quiet reflection can serve a similar purpose.</p>
+<p><strong>Deal with the source.</strong> Relaxation techniques reduce
+the effects of stress, but it is also important to tackle its causes
+where you can. Break a large problem into smaller steps, ask for help,
+and talk your worries through with people you trust. A <em>supportive
+social network</em> of friends, family and colleagues can offer advice,
+resources and practical help (Chapter 7). Taking regular breaks and
+keeping a hopeful outlook also make a difference.</p>
+<h2 id="finding-a-worklife-balance">Finding a Work–Life Balance</h2>
+<p>The Cambridge Dictionary defines work–life balance as “the amount of
+time you spend doing your job compared with the amount of time you spend
+with your family and doing things you enjoy” (Cambridge University
+Press, n.d.). A healthy balance protects mental and physical health,
+improves relationships and brings stability to both work and home.
+Overworking, in contrast, leads to burnout and, in the long run, lower
+productivity.</p>
+<p>Balance looks different for everyone, but a few principles help.
+<strong>Set priorities</strong>: deal with tasks in order of importance,
+and accept that not everything can be done today. <strong>Set clear
+boundaries</strong> between work and personal time, and communicate them
+to colleagues and family. <strong>Delegate</strong> tasks at work and at
+home, and, where possible, take advantage of <strong>flexible
+working</strong> arrangements (Leslie et al., 2012). <strong>Make
+self-care a priority</strong> rather than an afterthought (Chapter 8).
+And <strong>ask for help</strong> before work-related stress becomes
+overwhelming.</p>
+<p>For Emeka, change began with two small steps: a 20-minute evening
+walk with his wife instead of his usual beer, and a frank conversation
+with the customers who owed him money. Within a month his headaches had
+eased and he was sleeping better.</p>
+<div class="feature keypoints">
+<p><strong>Key points</strong></p>
+<ul>
+<li>Some stress is helpful, but long-lasting stress harms both body and
+mind.</li>
+<li>Learn your personal early warning signs: psychological, physical and
+behavioural.</li>
+<li>Breathing, relaxation, exercise, sleep and support all reduce
+stress; alcohol does not.</li>
+<li>Tackle the causes of stress where you can, and protect time for rest
+and family.</li>
+</ul>
+</div>
+<div class="feature reflect">
+<p><strong>Questions for reflection</strong></p>
+<ol type="1">
+<li>What are your three most common signs that you are under too much
+stress?</li>
+<li>Which one stress-management technique from this chapter will you
+practise this week?</li>
+</ol>
+</div>
+</section><section id="s22" class="page" hidden><h1 class="back unnumbered" id="worksheets">Worksheets</h1>
+<p>Tap any box to fill it in. Your entries are saved privately on this phone only.</p>
+<h2 class="worksheet" id="worksheet-1-sleep-diary">Worksheet 1: Sleep
+Diary</h2>
+<p>Fill this in each morning for two weeks (see Chapter 6).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Day</th>
+<th>Mon</th>
+<th>Tue</th>
+<th>Wed</th>
+<th>Thu</th>
+<th>Fri</th>
+<th>Sat</th>
+<th>Sun</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Time I went to bed</td>
+<td><textarea data-k="w1" rows="1"></textarea></td>
+<td><textarea data-k="w2" rows="1"></textarea></td>
+<td><textarea data-k="w3" rows="1"></textarea></td>
+<td><textarea data-k="w4" rows="1"></textarea></td>
+<td><textarea data-k="w5" rows="1"></textarea></td>
+<td><textarea data-k="w6" rows="1"></textarea></td>
+<td><textarea data-k="w7" rows="1"></textarea></td>
+</tr>
+<tr class="even">
+<td>Time I fell asleep (approx.)</td>
+<td><textarea data-k="w8" rows="1"></textarea></td>
+<td><textarea data-k="w9" rows="1"></textarea></td>
+<td><textarea data-k="w10" rows="1"></textarea></td>
+<td><textarea data-k="w11" rows="1"></textarea></td>
+<td><textarea data-k="w12" rows="1"></textarea></td>
+<td><textarea data-k="w13" rows="1"></textarea></td>
+<td><textarea data-k="w14" rows="1"></textarea></td>
+</tr>
+<tr class="odd">
+<td>Times I woke in the night</td>
+<td><textarea data-k="w15" rows="1"></textarea></td>
+<td><textarea data-k="w16" rows="1"></textarea></td>
+<td><textarea data-k="w17" rows="1"></textarea></td>
+<td><textarea data-k="w18" rows="1"></textarea></td>
+<td><textarea data-k="w19" rows="1"></textarea></td>
+<td><textarea data-k="w20" rows="1"></textarea></td>
+<td><textarea data-k="w21" rows="1"></textarea></td>
+</tr>
+<tr class="even">
+<td>Time I got up</td>
+<td><textarea data-k="w22" rows="1"></textarea></td>
+<td><textarea data-k="w23" rows="1"></textarea></td>
+<td><textarea data-k="w24" rows="1"></textarea></td>
+<td><textarea data-k="w25" rows="1"></textarea></td>
+<td><textarea data-k="w26" rows="1"></textarea></td>
+<td><textarea data-k="w27" rows="1"></textarea></td>
+<td><textarea data-k="w28" rows="1"></textarea></td>
+</tr>
+<tr class="odd">
+<td>Total hours slept</td>
+<td><textarea data-k="w29" rows="1"></textarea></td>
+<td><textarea data-k="w30" rows="1"></textarea></td>
+<td><textarea data-k="w31" rows="1"></textarea></td>
+<td><textarea data-k="w32" rows="1"></textarea></td>
+<td><textarea data-k="w33" rows="1"></textarea></td>
+<td><textarea data-k="w34" rows="1"></textarea></td>
+<td><textarea data-k="w35" rows="1"></textarea></td>
+</tr>
+<tr class="even">
+<td>Caffeine/alcohol after 2 p.m.? (what)</td>
+<td><textarea data-k="w36" rows="1"></textarea></td>
+<td><textarea data-k="w37" rows="1"></textarea></td>
+<td><textarea data-k="w38" rows="1"></textarea></td>
+<td><textarea data-k="w39" rows="1"></textarea></td>
+<td><textarea data-k="w40" rows="1"></textarea></td>
+<td><textarea data-k="w41" rows="1"></textarea></td>
+<td><textarea data-k="w42" rows="1"></textarea></td>
+</tr>
+<tr class="odd">
+<td>Screens in the hour before bed? (Y/N)</td>
+<td><textarea data-k="w43" rows="1"></textarea></td>
+<td><textarea data-k="w44" rows="1"></textarea></td>
+<td><textarea data-k="w45" rows="1"></textarea></td>
+<td><textarea data-k="w46" rows="1"></textarea></td>
+<td><textarea data-k="w47" rows="1"></textarea></td>
+<td><textarea data-k="w48" rows="1"></textarea></td>
+<td><textarea data-k="w49" rows="1"></textarea></td>
+</tr>
+<tr class="even">
+<td>How rested I felt (0–10)</td>
+<td><textarea data-k="w50" rows="1"></textarea></td>
+<td><textarea data-k="w51" rows="1"></textarea></td>
+<td><textarea data-k="w52" rows="1"></textarea></td>
+<td><textarea data-k="w53" rows="1"></textarea></td>
+<td><textarea data-k="w54" rows="1"></textarea></td>
+<td><textarea data-k="w55" rows="1"></textarea></td>
+<td><textarea data-k="w56" rows="1"></textarea></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Patterns I notice:</strong><textarea data-k="w161" rows="2"></textarea></p>
+<hr/>
+<h2 class="worksheet" id="worksheet-2-mood-and-activity-tracker">Worksheet 2: Mood and
+Activity Tracker</h2>
+<p>Each evening, rate your mood and note what you did (see Chapters 5
+and 8).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Day</th>
+<th>Mon</th>
+<th>Tue</th>
+<th>Wed</th>
+<th>Thu</th>
+<th>Fri</th>
+<th>Sat</th>
+<th>Sun</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mood (0 = very low, 10 = very good)</td>
+<td><textarea data-k="w57" rows="1"></textarea></td>
+<td><textarea data-k="w58" rows="1"></textarea></td>
+<td><textarea data-k="w59" rows="1"></textarea></td>
+<td><textarea data-k="w60" rows="1"></textarea></td>
+<td><textarea data-k="w61" rows="1"></textarea></td>
+<td><textarea data-k="w62" rows="1"></textarea></td>
+<td><textarea data-k="w63" rows="1"></textarea></td>
+</tr>
+<tr class="even">
+<td>Physical activity (type, minutes)</td>
+<td><textarea data-k="w64" rows="1"></textarea></td>
+<td><textarea data-k="w65" rows="1"></textarea></td>
+<td><textarea data-k="w66" rows="1"></textarea></td>
+<td><textarea data-k="w67" rows="1"></textarea></td>
+<td><textarea data-k="w68" rows="1"></textarea></td>
+<td><textarea data-k="w69" rows="1"></textarea></td>
+<td><textarea data-k="w70" rows="1"></textarea></td>
+</tr>
+<tr class="odd">
+<td>Time with other people</td>
+<td><textarea data-k="w71" rows="1"></textarea></td>
+<td><textarea data-k="w72" rows="1"></textarea></td>
+<td><textarea data-k="w73" rows="1"></textarea></td>
+<td><textarea data-k="w74" rows="1"></textarea></td>
+<td><textarea data-k="w75" rows="1"></textarea></td>
+<td><textarea data-k="w76" rows="1"></textarea></td>
+<td><textarea data-k="w77" rows="1"></textarea></td>
+</tr>
+<tr class="even">
+<td>Something I enjoyed</td>
+<td><textarea data-k="w78" rows="1"></textarea></td>
+<td><textarea data-k="w79" rows="1"></textarea></td>
+<td><textarea data-k="w80" rows="1"></textarea></td>
+<td><textarea data-k="w81" rows="1"></textarea></td>
+<td><textarea data-k="w82" rows="1"></textarea></td>
+<td><textarea data-k="w83" rows="1"></textarea></td>
+<td><textarea data-k="w84" rows="1"></textarea></td>
+</tr>
+<tr class="odd">
+<td>Something I achieved</td>
+<td><textarea data-k="w85" rows="1"></textarea></td>
+<td><textarea data-k="w86" rows="1"></textarea></td>
+<td><textarea data-k="w87" rows="1"></textarea></td>
+<td><textarea data-k="w88" rows="1"></textarea></td>
+<td><textarea data-k="w89" rows="1"></textarea></td>
+<td><textarea data-k="w90" rows="1"></textarea></td>
+<td><textarea data-k="w91" rows="1"></textarea></td>
+</tr>
+<tr class="even">
+<td>Hours of sleep last night</td>
+<td><textarea data-k="w92" rows="1"></textarea></td>
+<td><textarea data-k="w93" rows="1"></textarea></td>
+<td><textarea data-k="w94" rows="1"></textarea></td>
+<td><textarea data-k="w95" rows="1"></textarea></td>
+<td><textarea data-k="w96" rows="1"></textarea></td>
+<td><textarea data-k="w97" rows="1"></textarea></td>
+<td><textarea data-k="w98" rows="1"></textarea></td>
+</tr>
+</tbody>
+</table>
+<p><strong>What lifts my mood:</strong><textarea data-k="w162" rows="2"></textarea></p>
+<p><strong>What lowers my mood:</strong><textarea data-k="w163" rows="2"></textarea></p>
+<h2 class="worksheet" id="worksheet-3-my-goals">Worksheet 3: My
+Goals</h2>
+<p>Write goals that are specific, measurable and achievable (see Chapter
+12).</p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Goal 1</th>
+<th>Goal 2</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Area of life (e.g. sleep, food, activity, relationships)</td>
+<td><textarea data-k="w99" rows="1"></textarea></td>
+<td><textarea data-k="w100" rows="1"></textarea></td>
+</tr>
+<tr class="even">
+<td>My goal (what, when, how often)</td>
+<td><textarea data-k="w101" rows="1"></textarea></td>
+<td><textarea data-k="w102" rows="1"></textarea></td>
+</tr>
+<tr class="odd">
+<td>Why it matters to me</td>
+<td><textarea data-k="w103" rows="1"></textarea></td>
+<td><textarea data-k="w104" rows="1"></textarea></td>
+</tr>
+<tr class="even">
+<td>First small step</td>
+<td><textarea data-k="w105" rows="1"></textarea></td>
+<td><textarea data-k="w106" rows="1"></textarea></td>
+</tr>
+<tr class="odd">
+<td>Possible obstacles</td>
+<td><textarea data-k="w107" rows="1"></textarea></td>
+<td><textarea data-k="w108" rows="1"></textarea></td>
+</tr>
+<tr class="even">
+<td>How I will overcome them</td>
+<td><textarea data-k="w109" rows="1"></textarea></td>
+<td><textarea data-k="w110" rows="1"></textarea></td>
+</tr>
+<tr class="odd">
+<td>Who will encourage me</td>
+<td><textarea data-k="w111" rows="1"></textarea></td>
+<td><textarea data-k="w112" rows="1"></textarea></td>
+</tr>
+<tr class="even">
+<td>Date to review</td>
+<td><textarea data-k="w113" rows="1"></textarea></td>
+<td><textarea data-k="w114" rows="1"></textarea></td>
+</tr>
+<tr class="odd">
+<td>How it went</td>
+<td><textarea data-k="w115" rows="1"></textarea></td>
+<td><textarea data-k="w116" rows="1"></textarea></td>
+</tr>
+</tbody>
+</table>
+<h2 class="worksheet" id="worksheet-4-my-staying-well-and-crisis-plan">Worksheet 4: My Staying
+Well and Crisis Plan</h2>
+<p>Complete this with your health professional and, if you wish, a
+trusted family member or carer (see Chapters 11–13). Keep a copy where
+you and your family can find it.</p>
+<p><strong>Things that keep me well</strong> (routines, people,
+activities):</p>
+<hr/>
+<p><strong>My triggers</strong> (situations that make me more
+vulnerable):</p>
+<hr/>
+<p><strong>My early warning signs</strong> (changes in sleep, mood,
+thinking or behaviour that I or others may notice):</p>
+<hr/>
+<p><strong>What I will do if I notice early warning signs:</strong></p>
+<hr/>
+<p><strong>What I would like others to do:</strong></p>
+<hr/>
+<p><strong>My medicines and doses:</strong></p>
+<hr/>
+<p><strong>Important contacts</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Name</th>
+<th>Phone</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>My doctor / clinic</td>
+<td><textarea data-k="w117" rows="1"></textarea></td>
+<td><textarea data-k="w118" rows="1"></textarea></td>
+</tr>
+<tr class="even">
+<td>Trusted family member or friend</td>
+<td><textarea data-k="w119" rows="1"></textarea></td>
+<td><textarea data-k="w120" rows="1"></textarea></td>
+</tr>
+<tr class="odd">
+<td>Nearest hospital emergency department</td>
+<td><textarea data-k="w121" rows="1"></textarea></td>
+<td><textarea data-k="w122" rows="1"></textarea></td>
+</tr>
+<tr class="even">
+<td>Helpline</td>
+<td><textarea data-k="w123" rows="1"></textarea></td>
+<td><textarea data-k="w124" rows="1"></textarea></td>
+</tr>
+<tr class="odd">
+<td>Emergency services</td>
+<td><a class="tel" href="tel:112">112</a></td>
+<td><a class="tel" href="tel:112">112</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>In a crisis, I will:</strong><textarea data-k="w164" rows="2"></textarea></p>
+<h2 class="worksheet" id="worksheet-5-stress-log">Worksheet 5: Stress
+Log</h2>
+<p>When you feel stressed, note what happened and how you responded (see
+Chapter 3). After a week, look for patterns.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Date and time</th>
+<th>What happened</th>
+<th>Signs I noticed (body, thoughts, behaviour)</th>
+<th>Stress level (0–10)</th>
+<th>What I did</th>
+<th>Did it help?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><textarea data-k="w125" rows="1"></textarea></td>
+<td><textarea data-k="w126" rows="1"></textarea></td>
+<td><textarea data-k="w127" rows="1"></textarea></td>
+<td><textarea data-k="w128" rows="1"></textarea></td>
+<td><textarea data-k="w129" rows="1"></textarea></td>
+<td><textarea data-k="w130" rows="1"></textarea></td>
+</tr>
+<tr class="even">
+<td><textarea data-k="w131" rows="1"></textarea></td>
+<td><textarea data-k="w132" rows="1"></textarea></td>
+<td><textarea data-k="w133" rows="1"></textarea></td>
+<td><textarea data-k="w134" rows="1"></textarea></td>
+<td><textarea data-k="w135" rows="1"></textarea></td>
+<td><textarea data-k="w136" rows="1"></textarea></td>
+</tr>
+<tr class="odd">
+<td><textarea data-k="w137" rows="1"></textarea></td>
+<td><textarea data-k="w138" rows="1"></textarea></td>
+<td><textarea data-k="w139" rows="1"></textarea></td>
+<td><textarea data-k="w140" rows="1"></textarea></td>
+<td><textarea data-k="w141" rows="1"></textarea></td>
+<td><textarea data-k="w142" rows="1"></textarea></td>
+</tr>
+<tr class="even">
+<td><textarea data-k="w143" rows="1"></textarea></td>
+<td><textarea data-k="w144" rows="1"></textarea></td>
+<td><textarea data-k="w145" rows="1"></textarea></td>
+<td><textarea data-k="w146" rows="1"></textarea></td>
+<td><textarea data-k="w147" rows="1"></textarea></td>
+<td><textarea data-k="w148" rows="1"></textarea></td>
+</tr>
+<tr class="odd">
+<td><textarea data-k="w149" rows="1"></textarea></td>
+<td><textarea data-k="w150" rows="1"></textarea></td>
+<td><textarea data-k="w151" rows="1"></textarea></td>
+<td><textarea data-k="w152" rows="1"></textarea></td>
+<td><textarea data-k="w153" rows="1"></textarea></td>
+<td><textarea data-k="w154" rows="1"></textarea></td>
+</tr>
+<tr class="even">
+<td><textarea data-k="w155" rows="1"></textarea></td>
+<td><textarea data-k="w156" rows="1"></textarea></td>
+<td><textarea data-k="w157" rows="1"></textarea></td>
+<td><textarea data-k="w158" rows="1"></textarea></td>
+<td><textarea data-k="w159" rows="1"></textarea></td>
+<td><textarea data-k="w160" rows="1"></textarea></td>
+</tr>
+</tbody>
+</table>
+<p><strong>My most common stressors:</strong><textarea data-k="w165" rows="2"></textarea></p>
+<p><strong>What helps me most:</strong><textarea data-k="w166" rows="2"></textarea></p>
+</section><section id="s23" class="page" hidden><h1 class="back unnumbered" id="where-to-find-help">Where to Find
+Help</h1>
+<p><em>Information on this page was correct as at November 2026.
+Telephone numbers and services can change; please confirm before relying
+on them.</em></p>
+<h2 id="in-an-emergency">In an emergency</h2>
+<p>Call <strong><a class="tel" href="tel:112">112</a></strong> (national emergency number),
+<strong><a class="tel" href="tel:122">122</a></strong> (ambulance), <strong><a class="tel" href="tel:999">999</a></strong> (police) or
+<strong><a class="tel" href="tel:998">998</a></strong> (fire), or go to the nearest hospital emergency
+department. Helplines for people in emotional distress or thinking about
+suicide are listed on the page <em>If You Are in Crisis</em> at the
+front of this book.</p>
+<h2 id="specialist-mental-health-services">Specialist mental health
+services</h2>
+<p>Specialist assessment and treatment are available at:</p>
+<ul>
+<li><strong>Federal neuropsychiatric hospitals</strong>, including those
+at Yaba (Lagos), Aro (Abeokuta), Enugu, Calabar, Benin City, Kaduna,
+Maiduguri and Kware (Sokoto);</li>
+<li><strong>the psychiatry departments of teaching hospitals and federal
+medical centres</strong> across the country; and</li>
+<li><strong>state psychiatric hospitals and general hospitals</strong>
+with mental health units.</li>
+</ul>
+<p>Your local primary health care centre or general hospital can also
+assess you and refer you where necessary.</p>
+<h2 id="reliable-sources-of-information">Reliable sources of
+information</h2>
+<p>When looking for information online, choose sources run by hospitals,
+universities, government health agencies or recognised professional
+bodies, such as the World Health Organization (www.who.int). Be cautious
+of websites or social media accounts that promise quick cures or
+discourage medical treatment.</p>
+</section><section id="s24" class="page" hidden><h1 class="back unnumbered" id="glossary">Glossary</h1>
+<div class="glossary">
+<p><strong>Antioxidants:</strong> Substances in food that help protect
+the body’s cells from damage.</p>
+<p><strong>Burnout:</strong> A state of physical, emotional and mental
+exhaustion caused by prolonged stress, especially at work.</p>
+<p><strong>Carer:</strong> A family member or friend who provides unpaid
+support to someone who is ill, disabled or vulnerable. Also called a
+caregiver.</p>
+<p><strong>Cognitive behavioural therapy (CBT):</strong> A talking
+therapy that helps people change unhelpful patterns of thinking and
+behaviour.</p>
+<p><strong>Continuous positive airway pressure (CPAP):</strong> A
+machine that keeps the airway open during sleep by gently blowing air
+through a mask; used to treat sleep apnoea.</p>
+<p><strong>Cortisol:</strong> The body’s main stress hormone.</p>
+<p><strong>Dementia:</strong> A group of illnesses, such as Alzheimer’s
+disease, in which memory and thinking decline enough to affect daily
+life.</p>
+<p><strong>Delusion:</strong> A firmly held false belief that is not
+shared by others from the same culture and is not changed by
+evidence.</p>
+<p><strong>Detoxification (detox):</strong> Medically supervised
+withdrawal from alcohol or drugs.</p>
+<p><strong>Dopamine:</strong> A chemical messenger in the brain involved
+in motivation, pleasure and movement.</p>
+<p><strong>Endorphins:</strong> Natural chemicals released by the body,
+for example during exercise, that reduce pain and improve mood.</p>
+<p><strong>Eustress:</strong> Positive stress that motivates and
+energises.</p>
+<p><strong>Gut–brain axis:</strong> The two-way communication network
+between the digestive system and the brain.</p>
+<p><strong>Hallucination:</strong> Seeing, hearing, feeling, smelling or
+tasting something that is not there.</p>
+<p><strong>Microbiota (gut microbiome):</strong> The trillions of
+bacteria and other microorganisms that live in the digestive system.</p>
+<p><strong>Mindfulness:</strong> Paying attention to the present moment,
+on purpose and without judgement.</p>
+<p><strong>Omega-3 fatty acids:</strong> Healthy fats, found in oily
+fish and some seeds, that are important for brain health.</p>
+<p><strong>Postnatal (postpartum) depression:</strong> Depression that
+begins during the first year after giving birth.</p>
+<p><strong>Prebiotics:</strong> Types of fibre in food that feed the
+beneficial bacteria in the gut.</p>
+<p><strong>Probiotics:</strong> Live beneficial bacteria found in some
+fermented foods and supplements.</p>
+<p><strong>Psychosis:</strong> A state in which a person loses touch
+with reality, often with hallucinations or delusions.</p>
+<p><strong>Psychotherapy:</strong> Treatment of mental health problems
+through talking with a trained professional.</p>
+<p><strong>Relapse:</strong> The return of symptoms after a period of
+improvement.</p>
+<p><strong>Serotonin:</strong> A chemical messenger involved in mood,
+sleep and digestion.</p>
+<p><strong>Sleep apnoea:</strong> A condition in which breathing
+repeatedly stops and starts during sleep.</p>
+<p><strong>Sleep hygiene:</strong> Habits and surroundings that help a
+person sleep well.</p>
+<p><strong>Stigma:</strong> Negative attitudes and discrimination
+towards people because of a characteristic such as mental illness.</p>
+<p><strong>Substance use disorder:</strong> A condition in which a
+person cannot control their use of alcohol or drugs despite harm.</p>
+<p><strong>Tolerance:</strong> Needing more of a substance to get the
+same effect.</p>
+<p><strong>Treatment plan:</strong> A written or agreed plan, made with
+a health professional, setting out goals, treatments and follow-up.</p>
+<p><strong>Withdrawal:</strong> Unpleasant physical or mental symptoms
+that occur when a person stops or reduces a substance they have become
+dependent on.</p>
+</div>
+</section><section id="s27" class="page" hidden><h1 class="back unnumbered" id="about-the-editor">About the Editor</h1>
+<div class="about">
+<p><img class="editor-photo" loading="lazy" src="editor_photo.jpg"/></p>
+<p><strong>Dr Montfort Uche Olisa</strong>, MBBS, FMCPsych, is a
+Consultant Neuropsychiatrist and Unit Head at the Federal
+Neuropsychiatric Hospital, Enugu. He chairs the hospital’s Health
+Research Ethics Committee. He is also an Adjunct Senior Lecturer in the
+College of Medicine, Enugu State University of Science and Technology
+(ESUT).</p>
+<p>He is a Fellow of the National Postgraduate Medical College of
+Nigeria in Psychiatry. He provides specialist care at several hospitals
+and rehabilitation centres in Enugu and Anambra States. He is a Visiting
+Consultant at the Neuropsychiatric Hospital, Nawfia, where he founded
+its telepsychiatry programme.</p>
+<p>He is the founder of MindBridge Care, a connected mental health care
+platform. He is a familiar voice in public mental health education, with
+regular appearances on NTA Enugu, ETV Enugu and AfiaTV. Through the
+Healthy Living with Nonye Soludo programme, he has featured in several
+episodes educating the public on mental health and substance use
+disorders. He is Editor-in-Chief of the FMC Onitsha Newsletter. He is
+also completing a Master of Science (MSc) in Physiology at ESUT.</p>
+<p>His passion is making mental health care accessible, practical and
+free of stigma for every Nigerian family.</p>
+</div>
+</section><section id="fullbook" class="page" hidden><h1>Get the Full Book</h1>
+<p>This free app contains Chapters 1–3, the crisis helplines, all five worksheets and the glossary. The complete book has <b>15 chapters</b>, including nutrition, exercise, sleep, relationships, self-care, alcohol and drugs, mental health across life's stages, seeking professional help and a guide for carers.</p>
+<ul style="list-style:none;padding-left:0"><li><b>1. Introduction (free in this app)</b></li><li><b>2. Understanding Mental Health (free in this app)</b></li><li><b>3. Managing Stress (free in this app)</b></li><li>4. Nutrition and Mental Health</li><li>5. Exercise and Mental Health</li><li>6. Sleep and Mental Health</li><li>7. Social Connections and Mental Health</li><li>8. Self-Care and Mental Health</li><li>9. Alcohol, Drugs and Mental Health</li><li>10. Mental Health Across Life’s Stages</li><li>11. Seeking Professional Help</li><li>12. Maintaining Long-Term Mental Health</li><li>13. Supporting Someone with a Mental Health Condition: A Guide for Carers</li><li>14. Living with Schizoaffective Disorder: A Personal Testimony</li><li>15. Conclusion</li></ul>
+<div class="feature keypoints"><p><b>Where to get it</b></p><p>Print and ebook editions are coming soon on Amazon, Google Play Books and Selar.</p></div>
+</section>
+</main>
+<script>
+const pages=[...document.querySelectorAll('section.page')];
+const order=pages.map(p=>p.id).filter(id=>id!=='find');
+const toc=document.getElementById('toc'), shade=document.getElementById('shade');
+function closeNav(){toc.classList.remove('open');shade.classList.remove('on');}
+document.getElementById('menu').onclick=()=>{toc.classList.add('open');shade.classList.add('on');};
+shade.onclick=closeNav;
+function show(){
+  const id=(location.hash||'#home').slice(1);
+  let target=document.getElementById(id), page=target&&target.closest('section.page');
+  if(!page){page=document.getElementById('home');}
+  pages.forEach(p=>p.hidden=(p!==page));
+  const h=page.querySelector('h1'); document.getElementById('htitle').textContent=page.id==='home'?'Lifestyle and Mental Health':(h?h.textContent:'');
+  let pg=page.querySelector('.pager'); if(pg) pg.remove();
+  const i=order.indexOf(page.id);
+  if(page.id!=='home'&&i>=0){
+    pg=document.createElement('div'); pg.className='pager';
+    if(i>1) pg.innerHTML+=`<a href="#${order[i-1]}">‹ Previous</a>`;
+    if(i<order.length-1) pg.innerHTML+=`<a href="#${order[i+1]}">Next ›</a>`;
+    page.appendChild(pg);
+  }
+  closeNav();
+  requestAnimationFrame(()=>{ if(target&&target!==page) target.scrollIntoView(); else window.scrollTo(0,0); });
+  try{localStorage.setItem('last',page.id);}catch(e){}
+}
+addEventListener('hashchange',show); show();
+// font size
+let fs=17; try{fs=+localStorage.getItem('fs')||17;}catch(e){}
+function setFs(){document.documentElement.style.setProperty('--fs',fs+'px');try{localStorage.setItem('fs',fs);}catch(e){}}
+setFs(); document.querySelectorAll('[data-fs]').forEach(b=>b.onclick=()=>{fs=Math.max(14,Math.min(24,fs+ +b.dataset.fs));setFs();});
+// worksheets saved locally
+document.querySelectorAll('textarea[data-k]').forEach(t=>{
+  try{t.value=localStorage.getItem('ws-'+t.dataset.k)||'';}catch(e){}
+  t.addEventListener('input',()=>{try{localStorage.setItem('ws-'+t.dataset.k,t.value);}catch(e){}});
+});
+const wsPage=document.getElementById('s22');
+if(wsPage){const b=document.createElement('button');b.textContent='Clear all my worksheet entries';b.style.cssText='margin:16px 0;padding:10px;border-radius:8px;border:1px solid #9b2c2c;color:#9b2c2c;background:#fff';
+b.onclick=()=>{if(confirm('Delete all worksheet entries saved on this phone?')){wsPage.querySelectorAll('textarea[data-k]').forEach(t=>{t.value='';try{localStorage.removeItem('ws-'+t.dataset.k);}catch(e){}});}};
+wsPage.insertBefore(b,wsPage.children[1]);}
+// search
+const idx=pages.filter(p=>!['home','find'].includes(p.id)).map(p=>({id:p.id,title:(p.querySelector('h1')||{}).textContent||'',text:p.textContent}));
+document.getElementById('search').addEventListener('input',e=>{
+  const q=e.target.value.trim().toLowerCase(), out=document.getElementById('results'); out.innerHTML='';
+  if(q.length<3) return;
+  idx.forEach(s=>{const i=s.text.toLowerCase().indexOf(q); if(i<0) return;
+    const snip=s.text.slice(Math.max(0,i-60),i+90).replace(/\s+/g,' ');
+    const a=document.createElement('a'); a.href='#'+s.id; a.innerHTML=`${s.title}<small>…${snip.replace(/</g,'&lt;')}…</small>`; out.appendChild(a);});
+  if(!out.children.length) out.textContent='No results.';
+});
+if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
+</body></html>
