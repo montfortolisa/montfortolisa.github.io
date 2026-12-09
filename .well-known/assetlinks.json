@@ -37,7 +37,8 @@
       "namespace": "android_app",
       "package_name": "com.medyield.medexamine",
       "sha256_cert_fingerprints": [
-        "93:83:2D:BA:48:1D:CE:B6:77:15:EA:4A:D2:32:00:0D:1E:89:1F:4C:D5:51:A4:36:4B:7E:30:7B:A1:E0:EA:9C"
+        "93:83:2D:BA:48:1D:CE:B6:77:15:EA:4A:D2:32:00:0D:1E:89:1F:4C:D5:51:A4:36:4B:7E:30:7B:A1:E0:EA:9C",
+        "1F:2A:E4:B0:2D:0E:7A:BA:99:8C:EA:60:A9:7F:F7:5B:E3:08:5B:FD:EB:7D:7C:3F:BC:CE:E0:11:7E:F2:65:FD"
       ]
     }
   }
