@@ -1,6 +1,8 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.medyield.psychiatry",
@@ -13,7 +15,9 @@
     }
   },
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "org.neuromindcare.lmh",
@@ -22,6 +26,18 @@
         "DA:F0:DC:88:0C:46:5B:5D:3A:3A:3A:DB:C9:93:55:9F:E8:29:7C:B1:75:00:8E:E9:5B:E8:75:AC:54:BD:BA:CD",
         "1F:C3:CF:97:19:C2:BA:93:C0:2C:87:B4:E2:AE:93:59:38:EE:17:8E:BA:40:AE:DC:C1:7F:3B:5D:44:0D:3A:F8",
         "62:F5:9B:83:E3:2A:F7:F6:D7:7B:A5:0E:AC:9A:00:59:BC:CC:3A:D2:55:7D:9F:E4:62:FF:37:23:FB:F8:F8:30"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.medyield.medexamine",
+      "sha256_cert_fingerprints": [
+        "93:83:2D:BA:48:1D:CE:B6:77:15:EA:4A:D2:32:00:0D:1E:89:1F:4C:D5:51:A4:36:4B:7E:30:7B:A1:E0:EA:9C"
       ]
     }
   }
