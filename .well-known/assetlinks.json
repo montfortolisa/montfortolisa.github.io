@@ -41,5 +41,17 @@
         "1F:2A:E4:B0:2D:0E:7A:BA:99:8C:EA:60:A9:7F:F7:5B:E3:08:5B:FD:EB:7D:7C:3F:BC:CE:E0:11:7E:F2:65:FD"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.medyield.medquest",
+      "sha256_cert_fingerprints": [
+        "06:DD:E2:8D:AB:49:8C:1D:9F:81:17:EE:3D:C2:60:79:E3:9B:15:2A:DF:2B:EA:A0:70:39:61:E3:1E:18:F2:41"
+      ]
+    }
   }
 ]
